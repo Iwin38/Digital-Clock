@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="clock-container">
+        <div class="theme-toggle">
+            <button id="themeToggle" class="toggle-btn">
+                <span class="icon sun-icon">☀️</span>
+                <span class="icon moon-icon">🌙</span>
+            </button>
+            <span class="auto-mode">Auto Mode</span>
+            <label class="switch">
+                <input type="checkbox" id="autoMode" checked>
+                <span class="slider"></span>
+            </label>
+        </div>
+
+        <div class="clock-display">
+            <div class="time" id="time">12:00:00</div>
+            <div class="date" id="date">Monday, January 1, 2024</div>
+            <div class="timezone" id="timezone">GMT+0000</div>
+        </div>
+
+        <div class="additional-info">
+            <div class="info-item">
+                <span class="label">12-Hour Format:</span>
+                <span class="value" id="time12">12:00:00 AM</span>
+            </div>
+            <div class="info-item">
+                <span class="label">UTC Time:</span>
+                <span class="value" id="utcTime">12:00:00</span>
+            </div>
+            <div class="info-item">
+                <span class="label">Day of Year:</span>
+                <span class="value" id="dayOfYear">1</span>
+            </div>
+            <div class="info-item">
+                <span class="label">Week Number:</span>
+                <span class="value" id="weekNumber">1</span>
+            </div>
+        </div>
+
+        <div class="background-decoration">
+            <div class="decoration-element"></div>
+            <div class="decoration-element"></div>
+            <div class="decoration-element"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
